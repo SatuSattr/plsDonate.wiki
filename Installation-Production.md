@@ -42,7 +42,7 @@ Follow the steps below to resolve each of them:
 
 <div align="center">
    <img
-    src="../images/tako-dashboard.png"
+    src="images/tako-dashboard.png"
     alt="Tako Dashboard showing the Creator Account setup page"
     height="280"
    >
