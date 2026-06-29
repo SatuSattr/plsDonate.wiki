@@ -13,7 +13,7 @@
 
 ### Background story
 
-**plsDonate** started as a side project built with [Skript](https://github.com/SkriptLang/Skript), alongside [Skript-Reflect](https://github.com/SkriptLang/skript-reflect) and [SkBee](https://github.com/ShaneBeee/SkBee). It somehow grew into one of my most complex Skript projects, with SQLite Database, cool bedrock forms, an HTTP server, and a configurable config.yml just like a real plugin. After five months, I looked at my code at 1 AM and thought, _"Why am I doing this? Why not just make it a real plugin?"_ That's how the plsDonate plugin was born. You can check out the original Skript version [here]() tho i dont know if it still works or no lol.
+**plsDonate** started as a side project built with [Skript](https://github.com/SkriptLang/Skript), alongside [Skript-Reflect](https://github.com/SkriptLang/skript-reflect) and [SkBee](https://github.com/ShaneBeee/SkBee). It somehow grew into one of my most complex Skript projects, with SQLite Database, cool bedrock forms, an HTTP server, and a configurable config.yml just like a real plugin. After five months, I looked at my code at 1 AM and thought, _"Why am I doing this? Why not just make it a real plugin?"_ That's how the plsDonate plugin was born. You can check out the original Skript version [here](https://gist.github.com/SatuSattr/f3d9ef53311f55b0f49db6ece305410b) tho i dont know if it still works or no lol.
 
 ---
 
