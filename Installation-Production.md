@@ -42,7 +42,7 @@ Follow the steps below to resolve each of them:
 
 <div align="center">
   <img
-    src="images/tako-dashboard.png"
+    src="images/tako_dashboard.png"
     alt="Tako Dashboard showing the Creator Account setup page"
     height="320"
   >
@@ -63,7 +63,7 @@ Follow the steps below to resolve each of them:
 
    <div align="center">
      <img
-       src="images/tako-integration-directives.png"
+       src="images/tako_integration_directives.png"
        alt="Tako Dashboard showing the Integration settings"
        height="320"
      >
@@ -77,7 +77,7 @@ Follow the steps below to resolve each of them:
 
    <div align="center">
      <img
-       src="images/tako-webhook-token-directives.png"
+       src="images/tako_webhook_token_directives.png"
        alt="Tako Dashboard showing the webhook token setup"
        height="320"
      >
@@ -101,7 +101,7 @@ Follow the steps below to resolve each of them:
 
    <div align="center">
      <img
-       src="images/tako-integration-directives.png"
+       src="images/tako_integration_directives.png"
        alt="Tako Dashboard showing the Integration settings"
        height="320"
      >
@@ -114,7 +114,7 @@ Follow the steps below to resolve each of them:
 
    <div align="center">
      <img
-       src="images/tako-api-key-directives.png"
+       src="images/tako_api_key_directives.png"
        alt="Tako Dashboard showing the API Key settings"
        height="320"
      >
@@ -141,7 +141,7 @@ Follow the steps below to resolve each of them:
 
    <div align="center">
      <img
-       src="images/app-password-create.png"
+       src="images/app_password_create.png"
        alt="Google Account settings showing the App Password creation dialog"
        height="320"
      >
