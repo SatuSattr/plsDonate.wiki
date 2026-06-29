@@ -87,6 +87,6 @@ And more!
 
 - **Paper** 1.21 - 26.1
 - **Java** 21+
-- A **[Tako.id](https://tako.id/)**
+- A **[Tako](https://tako.id/)** account with a creator account registered
 - _Optional_ — [GeyserMC](https://geysermc.org/) + [Floodgate](https://geysermc.org/wiki/floodgate/) for Bedrock support
 - _Optional_ — [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) for `%plsdonate_*%` placeholders
