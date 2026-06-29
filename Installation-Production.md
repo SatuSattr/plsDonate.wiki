@@ -187,14 +187,41 @@ Follow the steps below to resolve each of them:
    Double-check that the `port` setting in `config.yml` matches the port you allocated for the webhook in step 1.
 
 3. **Configure Webhook URL in Tako**
-   - Go to your Tako Creator Dashboard and select **Integrasi** from the sidebar.
+   - Go to your [Tako Dashboard](https://tako.id/me) and open your Creator account.
+   - Select **Integrasi** from the sidebar menu.
+
+   <div align="center">
+      <br>
+     <img
+       src="images/tako_integration_directives.png"
+       alt="Tako Dashboard showing the Integration settings"
+       height="320"
+     >
+     <br>
+     <sub><em>Screenshot of the Tako Dashboard. All rights belong to <a href="https://tako.id">Tako</a>.</em></sub>
+     <br><br>
+   </div>
+                                 
    - Scroll down to the **Notifikasi Webhook** section.
    - In the **Webhook URL** field, enter your server's public IP and the allocated plsDonate port in the format:
      `http://<your-server-ip>:<plsdonate-port>/plsdonate` (e.g., `http://271.182.27.21:21172/plsdonate`).
    - Click the **Simpan** (Save) button at the bottom of the page.
 
+     <br>
+
+   <div align="center">
+     <img
+       src="images/add_webhook_url.png"
+       alt="Google Account settings showing the App Password creation dialog"
+       height="320"
+     >
+     <br>
+     <sub><em>Screenshot of the Tako Dashboard. All rights belong to <a href="https://tako.id">Tako</a>.</em></sub>
+     <br><br>
+   </div>
+
 4. **Test the Integration**
-   - Click the **Tes Notifikasi** (Test Notification) button in the Tako dashboard.
+   - Click the **Tes Notifikasi** button in the Tako dashboard.
    - Check your server console. You should see a replay warning indicating a successful connection:
      ```terminal
      [plsDonate] Received potential replay attack or unrecorded transaction: 05a3b6a3-0bf1-4738-9c93-1a9516a1bbf9 from Siluman Taplak Meja
