@@ -32,7 +32,7 @@ When the plugin loads for the first time, you will see four warnings in your ser
 
 Follow the steps below to resolve each of them:
 
-### A. Creator Account is Empty
+### A. Creator Account
 
 > `[plsDonate] [!] Tako.id Creator is empty! (tako.creator)`
 
@@ -41,26 +41,22 @@ Follow the steps below to resolve each of them:
 3. Create your Creator Account.
 
 <div align="center">
-   <img
+  <img
     src="images/tako-dashboard.png"
     alt="Tako Dashboard showing the Creator Account setup page"
     height="280"
-   >
-   <br>
-   <sub><em>Screenshot of the Tako Dashboard</a>. All rights belong to <a href="https://tako.id" target="_blank">Tako</a>.</em></sub>
-   <br>
+  >
+  <br>
+  <sub><em>Screenshot of the Tako Dashboard. All rights belong to <a href="https://tako.id">Tako</a>.</em></sub>
+  <br><br>
 </div>
 
-4. Open the configuration file: `plugins/plsDonate/config.yml`.
-5. Locate line 24 and fill in the `creator` field with your exact, case-sensitive creator name:
+4. Open the configuration file `plugins/plsDonate/config.yml`.
+5. Locate line 24 and fill in the `creator: ''` field with your exact **case-sensitive** creator name.
 
-```yaml
-creator: "YourCreatorName"
-```
+### B. Webhook Token
 
-### B. Webhook Token is Not Set
-
-**Warning:** `[plsDonate] [!] Tako.id Webhook Token is not set! (tako.webhook-token)`
+> `[plsDonate] [!] Tako.id Webhook Token is not set! (tako.webhook-token)`
 
 1. Go to your [Tako Dashboard](https://tako.id/me) and open your Creator account.
 2. Select **Integrasi** from the sidebar menu.
