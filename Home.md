@@ -1,4 +1,4 @@
-![Wiki Banner](https://i.imgur.com/EgLOLuc.png)
+![Wiki Banner](images/banner.png)
 
 # Welcome to the plsDonate Wiki
 

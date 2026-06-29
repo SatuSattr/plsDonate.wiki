@@ -23,7 +23,7 @@ This guide is for production servers (such as those hosted on Pterodactyl panels
 
 When the plugin loads for the first time, you will see four warnings in your server console.
 
-```terminal
+```bash
 [plsDonate] [!] Tako.id Creator is empty! (tako.creator)
 [plsDonate] [!] Tako.id Webhook Token is not set! (tako.webhook-token)
 [plsDonate] [!] Tako.id API Key is empty! (tako.api-key)
@@ -223,6 +223,6 @@ Follow the steps below to resolve each of them:
 4. **Test the Integration**
    - Click the **Tes Notifikasi** button in the Tako dashboard.
    - Check your server console. You should see a replay warning indicating a successful connection:
-     ```terminal
-     [plsDonate] Received potential replay attack or unrecorded transaction: 05a3b6a3-0bf1-4738-9c93-1a9516a1bbf9 from Siluman Taplak Meja
+     ```bash
+     [plsDonae] Received potential replay attack or unrecorded transaction: 05a3b6a3-0bf1-4738-9c93-1a9516a1bbf9 from Siluman Taplak Meja
      ```
