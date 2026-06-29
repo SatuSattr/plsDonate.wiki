@@ -1,20 +1,92 @@
-# Welcome to the plsDonate Wiki 🪙
+![Wiki Banner](https://i.imgur.com/EgLOLuc.png)
 
-**plsDonate** is a Minecraft plugin that integrates your server with **Tako.id** to receive donations directly from the in-game command.
+# Welcome to the plsDonate Wiki
 
----
-
-## 🚀 Why plsDonate?
-
-* **Flexible Donation Triggers:** Execute commands automatically on a donation. Features comprehensive conditional logic, allowing you to run different commands based on the donation amount
-
-* **Instant Gateway Setup:** No business documents or complex payment gateway setup. Register on Tako.id, paste your API credentials, and start accepting donations immediately without having to overthink about the payment gateway.
-
-* **Seamless Flow:** Players create donation request directly in-game without needing to fill out external web forms and the payment link will be sent directly to their email.
-
----
+**plsDonate** is a Minecraft plugin designed specifically for Indonesian Minecraft server owners to seamlessly accept donations without the hassle of setting up an external webstore or acquiring complex business licenses for local payment gateways (like Midtrans or Xendit) by simply integrating local streamer donation platform [Tako.id](https://tako.id) into the server, allowing player to make a donation request directly from the in-game command.
 
 ## 📖 Table of Contents
 
-* **[Installation Guide (Production)](Installation-Production)** — For public servers (Pterodactyl, VPS, Docker) with open ports.
-* **[Installation Guide (Testing & Localhost)](Installation-Testing)** — For local test servers running on localhost using **ngrok**.
+- **[Installation Guide (Production)](Installation-Production)** — For public servers (Pterodactyl, VPS, Docker) with open ports.
+- **[Installation Guide (Testing & Localhost)](Installation-Testing)** — For local test servers running on localhost using **ngrok**.
+
+---
+
+### Background story
+
+**plsDonate** started as a side project built with [Skript](https://github.com/SkriptLang/Skript), alongside [Skript-Reflect](https://github.com/SkriptLang/skript-reflect) and [SkBee](https://github.com/ShaneBeee/SkBee). It somehow grew into one of my most complex Skript projects, with SQLite Database, cool bedrock forms, an HTTP server, and a configurable config.yml just like a real plugin. After five months, I looked at my code at 1 AM and thought, _"Why am I doing this? Why not just make it a real plugin?"_ That's how the plsDonate plugin was born. You can check out the original Skript version [here]() tho i dont know if it still works or no lol.
+
+---
+
+## What we offer
+
+<table>
+<tr>
+<td width="60">
+<img src="https://i.imgur.com/taDjJcc.png" width="120" alt="Flexible">
+</td>
+<td>
+
+<b>Donation Triggers</b><br>
+Execute commands automatically whenever a donation is received.
+Equiped with conditional and mathematical effect in every trigger.
+
+</td>
+</tr>
+
+<tr>
+<td width="60">
+<img src="https://i.imgur.com/EtPNpT4.png" width="120" alt="Setup">
+</td>
+<td>
+
+<b>Tako Integration</b><br>
+Skip complicated payment gateway registration. Simply create a Tako.id account, paste your API credentials, and start accepting donations within minutes.
+
+</td>
+</tr>
+
+<tr>
+<td width="60">
+<img src="https://i.imgur.com/q7A0UJD.png" width="120" alt="Flow">
+</td>
+<td>
+
+<b>Seamless Player Experience</b><br>
+Players create donation requests directly in-game. Payment links are automatically delivered to their email without requiring external forms.
+
+</td>
+</tr>
+</table>
+
+And more!
+
+---
+
+## Cross Platform Support
+
+**plsDonate** offers a native experience for both Java and Bedrock. Bedrock players connected through [GeyserMC](https://geysermc.org/) and [Floodgate](https://geysermc.org/wiki/floodgate/) will automatically receive beautiful interactive forms, while Java players using interactive chat-based interface.
+
+<table>
+<tr>
+<th align="center"> Bedrock Edition</th>
+<th align="center"> Java Edition</th>
+</tr>
+<tr>
+<td align="center">
+<img src="https://i.imgur.com/XIRBBWM.png" width="350" alt="Bedrock Screenshot">
+</td>
+<td align="center">
+<img src="https://i.imgur.com/BR7kEDc.png" width="350" alt="Java Screenshot">
+</td>
+</tr>
+</table>
+
+---
+
+## Requirements
+
+- **Paper** 1.21 - 26.1
+- **Java** 21+
+- A **[Tako.id](https://tako.id/)**
+- _Optional_ — [GeyserMC](https://geysermc.org/) + [Floodgate](https://geysermc.org/wiki/floodgate/) for Bedrock support
+- _Optional_ — [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) for `%plsdonate_*%` placeholders
