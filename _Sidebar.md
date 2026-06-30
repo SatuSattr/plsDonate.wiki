@@ -6,7 +6,7 @@
   * [Installation (Testing & Local)](Installation-Testing)
 * **Configuration & Reference**
   * [Commands & Permissions](Commands-&-Permissions)
-  * [PlaceholderAPI Integration](PlaceholderAPI)
+  * [PlaceholderAPI Integration](PlaceholderAPI-Integration.md)
   * [Email Configuration](Email-Configuration)
   * [Donation Triggers](Donation-Triggers)
 
