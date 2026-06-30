@@ -1,5 +1,3 @@
-# Email & SMTP Configuration
-
 This page explains how to configure the email receipt system in **plsDonate**. This system is crucial for providing Bedrock Edition players with clickable payment links, as they cannot open links directly in-game.
 
 ---
