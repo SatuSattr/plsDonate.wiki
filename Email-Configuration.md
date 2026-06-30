@@ -2,9 +2,6 @@
 
 This page explains how to configure the email receipt system in **plsDonate**. This system is crucial for providing Bedrock Edition players with clickable payment links, as they cannot open links directly in-game.
 
-> [!TIP]
-> For a detailed, step-by-step example of setting up a Gmail SMTP service using Google App Passwords, please refer to the **[Installation Guide (Production)](Installation-Production#d-smtp-credentials-are-defaultblank)** or the **[Installation Guide (Testing & Localhost)](Installation-Testing)** manual.
-
 ---
 
 ## Configuration Overview
@@ -87,6 +84,30 @@ To prevent donation receipt failures due to rate limits, server blocklists, or t
 * If Host `"1"` fails (e.g., returns a connection timeout or authentication error), the plugin automatically falls back to Host `"2"`, then Host `"3"`, and so on.
 * You can define as many host configurations as needed in `config.yml`.
 
+### Multi-Host Example Configuration
+
+```yaml
+hosts:
+  "1":
+    host: "smtp.gmail.com"
+    port: 587
+    user: "primary-email@gmail.com"
+    pass: "gmail_app_password"
+    secure: false
+    from:
+      name: "Server Store (Primary)"
+      email: ""
+  "2":
+    host: "smtp.mailgun.org"
+    port: 587
+    user: "postmaster@yourdomain.com"
+    pass: "mailgun_api_password"
+    secure: false
+    from:
+      name: "Backup Donation Service"
+      email: "donations@yourdomain.com"
+```
+
 ### Host Attributes
 
 * **`host`**: The SMTP server address of your provider (e.g., `smtp.gmail.com` or `smtp.mailgun.org`).
@@ -96,3 +117,6 @@ To prevent donation receipt failures due to rate limits, server blocklists, or t
 * **`secure`**: Set to `true` to enable SSL connection (usually for port `465`), or `false` for STARTTLS (usually for port `587`).
 * **`from.name`**: The display name for emails sent specifically through this host.
 * **`from.email`**: The sender email address. If omitted or left empty (`""`), the plugin defaults to the login `user` email address.
+
+> [!TIP]
+> For a detailed, step-by-step example of setting up a Gmail SMTP service using Google App Passwords, please refer to the **[Installation Guide (Production)](Installation-Production#d-smtp-credentials-are-defaultblank)** or the **[Installation Guide (Testing & Localhost)](Installation-Testing)** manual.
