@@ -1,5 +1,3 @@
-# Installation (Testing & Localhost)
-
 This guide is for local development and testing environments (e.g., running a Minecraft server on your personal Windows/Mac computer). Because local servers are not accessible from the public internet, this guide includes instructions for setting up **ngrok** to receive webhook notifications.
 
 ---
