@@ -1,5 +1,3 @@
-# Donation Triggers
-
 The **Donation Triggers** system in **plsDonate** allows you to automate rewards on your server by executing console commands when a successful donation is received. By configuring conditions and mathematical scaling, you can automate rank purchases, item distribution, and currency additions.
 
 ---
