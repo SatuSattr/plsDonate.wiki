@@ -7,6 +7,6 @@
 * **Configuration & Reference**
   * [Commands & Permissions](Commands-&-Permissions)
   * [PlaceholderAPI Integration](PlaceholderAPI)
-  * [Email & SMTP Setup](Email-Configuration)
+  * [Email Configuration](Email-Configuration)
 
 <br>
