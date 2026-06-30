@@ -21,14 +21,14 @@ email:
 
   # Fallback SMTP Host System
   hosts:
-    "1":
-      host: "smtp.gmail.com"
+    1:
+      host: smtp.gmail.com
       port: 587
-      user: "email@gmail.com"
-      pass: "your_app_password"
+      user: email@gmail.com
+      pass: your_app_password
       secure: false
       from:
-        name: "plsDonate"
+        name: plsDonate
         email: "" # If left blank, the login email (user) will be used.
 ```
 
@@ -89,23 +89,23 @@ To prevent donation receipt failures due to rate limits, server blocklists, or t
 ```yaml
 hosts:
   "1":
-    host: "smtp.gmail.com"
+    host: smtp.gmail.com
     port: 587
-    user: "primary-email@gmail.com"
-    pass: "gmail_app_password"
+    user: primary-email@gmail.com
+    pass: gmail_app_password
     secure: false
     from:
-      name: "Server Store (Primary)"
+      name: plsDonate
       email: ""
   "2":
-    host: "smtp.mailgun.org"
+    host: smtp.mailgun.org
     port: 587
-    user: "postmaster@yourdomain.com"
-    pass: "mailgun_api_password"
+    user: postmaster@yourdomain.com
+    pass: mailgun_api_password
     secure: false
     from:
-      name: "Backup Donation Service"
-      email: "donations@yourdomain.com"
+      name: plsDonate
+      email: ""
 ```
 
 ### Host Attributes
