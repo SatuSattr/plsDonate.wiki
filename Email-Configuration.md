@@ -2,6 +2,9 @@
 
 This page explains how to configure the email receipt system in **plsDonate**. This system is crucial for providing Bedrock Edition players with clickable payment links, as they cannot open links directly in-game.
 
+> [!TIP]
+> For a detailed, step-by-step example of setting up a Gmail SMTP service using Google App Passwords, please refer to the **[Installation Guide (Production)](Installation-Production#d-smtp-credentials-are-defaultblank)** or the **[Installation Guide (Testing & Localhost)](Installation-Testing)** manual.
+
 ---
 
 ## Configuration Overview
