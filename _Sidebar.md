@@ -8,9 +8,5 @@
   * [Commands & Permissions](Commands-&-Permissions)
   * [PlaceholderAPI Integration](PlaceholderAPI)
   * [Email & SMTP Setup](Email-Configuration)
-* **Resources**
-  * [GitHub Repository](https://github.com/SatuSattr/plsDonate)
-  * [Tako.id Creator Dashboard](https://tako.id/me)
-
 
 <br>
