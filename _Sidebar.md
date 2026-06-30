@@ -11,4 +11,4 @@
   * [GitHub Repository](https://github.com/SatuSattr/plsDonate)
   * [Tako.id Creator Dashboard](https://tako.id/me)
 
-<br><br>
+<br>
