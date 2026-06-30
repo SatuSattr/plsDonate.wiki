@@ -1,5 +1,3 @@
-# Installation (Production)
-
 This guide is for production servers (such as those hosted on Pterodactyl panels, custom VPS/Dedicated servers, or Docker containers) that have a public IP address and allow custom port allocation.
 
 ---
