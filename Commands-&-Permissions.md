@@ -1,5 +1,3 @@
-# Commands & Permissions
-
 This page lists all the commands and permission nodes available in **plsDonate**. The plugin uses two main command sets: `/donate` for players to make donation requests and `/plsdonate` (alias: `/pdn`) for administrators to manage configurations and the donation ledger.
 
 ## Commands Summary
