@@ -13,6 +13,7 @@
 ### Reference Manuals
 * [Commands & Permissions](Commands-&-Permissions) — Detailed commands, subcommands, arguments, and permission node mappings.
 * [PlaceholderAPI Integration](PlaceholderAPI) — Complete list of placeholders for scoreboards, chat, and holograms.
+* [Email & SMTP Setup](Email-Configuration) — How to configure dynamic email templates and multi-host fallback systems.
 
 ---
 
