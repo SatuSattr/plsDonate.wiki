@@ -1,5 +1,3 @@
-# PlaceholderAPI Integration
-
 **plsDonate** features full support for [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). This integration allows you to dynamically display donation statistics, milestone goals, real-time leaderboard data, and recent donators in chat formats, scoreboards, tablists, or holographic displays.
 
 The placeholder identifier for this plugin is `%plsdonate_*%`.
