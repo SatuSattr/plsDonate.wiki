@@ -15,6 +15,9 @@
 * [PlaceholderAPI Integration](PlaceholderAPI) — Complete list of placeholders for scoreboards, chat, and holograms.
 * [Email & SMTP Setup](Email-Configuration) — How to configure dynamic email templates and multi-host fallback systems.
 
+### Advanced Configuration
+* [Donation Triggers](Donation-Triggers) — Set up advanced math expressions, player conditions, and offline reward execution logic.
+
 ---
 
 ### Background story

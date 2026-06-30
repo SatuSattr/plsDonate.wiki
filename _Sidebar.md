@@ -8,5 +8,7 @@
   * [Commands & Permissions](Commands-&-Permissions)
   * [PlaceholderAPI Integration](PlaceholderAPI)
   * [Email Configuration](Email-Configuration)
+* **Advanced Mechanics**
+  * [Donation Triggers](Donation-Triggers)
 
 <br>
