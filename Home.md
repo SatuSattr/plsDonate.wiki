@@ -6,8 +6,10 @@
 
 ## 📖 Table of Contents
 
-- **[Installation Guide (Production)](Installation-Production)** — For public servers (Pterodactyl, VPS, Docker) with open ports.
-- **[Installation Guide (Testing & Localhost)](Installation-Testing)** — For local test servers running on localhost using **ngrok**.
+- **[Installation Guide (Production)](Installation-Production)**
+- **[Installation Guide (Testing & Localhost)](Installation-Testing)** 
+- **[Commands & Permissions](Commands-&-Permissions)** 
+- **[PlaceholderAPI Integration](PlaceholderAPI)** 
 
 ---
 
