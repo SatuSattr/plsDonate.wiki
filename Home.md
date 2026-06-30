@@ -4,12 +4,15 @@
 
 **plsDonate** is a Minecraft plugin designed specifically for Indonesian Minecraft server owners to seamlessly accept donations without the hassle of setting up an external webstore or acquiring complex business licenses for local payment gateways (like Midtrans or Xendit) by simply integrating local streamer donation platform [Tako.id](https://tako.id) into the server, allowing player to make a donation request directly from the in-game command.
 
-## Table of Contents
+## Documentation Index
 
-- **[Installation Guide (Production)](Installation-Production)**
-- **[Installation Guide (Testing & Localhost)](Installation-Testing)** 
-- **[Commands & Permissions](Commands-&-Permissions)** 
-- **[PlaceholderAPI Integration](PlaceholderAPI)** 
+### Getting Started
+* [Installation Guide (Production)](Installation-Production) — Setting up plsDonate on a public VPS, Pterodactyl, or dedicated server.
+* [Installation Guide (Testing & Localhost)](Installation-Testing) — Setting up a local test server using ngrok to tunnel Tako.id webhooks.
+
+### Reference Manuals
+* [Commands & Permissions](Commands-&-Permissions) — Detailed commands, subcommands, arguments, and permission node mappings.
+* [PlaceholderAPI Integration](PlaceholderAPI) — Complete list of placeholders for scoreboards, chat, and holograms.
 
 ---
 
