@@ -7,8 +7,6 @@
 * **Configuration & Reference**
   * [Commands & Permissions](Commands-&-Permissions)
   * [PlaceholderAPI Integration](PlaceholderAPI)
-* **Resources**
-  * [GitHub Repository](https://github.com/SatuSattr/plsDonate)
-  * [Tako.id Creator Dashboard](https://tako.id/me)
+
 
 <br>
