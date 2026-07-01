@@ -61,7 +61,7 @@ Follow the steps below to resolve each of them:
 </div>
 
 4. Open the configuration file `plugins/plsDonate/config.yml`.
-5. Locate line 24 and fill in the `creator: ''` field with your exact **case-sensitive** creator name.
+5. Locate line 22 and fill in the `creator: ''` field with your exact **case-sensitive** creator name.
 
 ### B. Webhook Token
 
@@ -96,7 +96,7 @@ Follow the steps below to resolve each of them:
    </div>
 
 5. Open `plugins/plsDonate/config.yml`.
-6. Locate line 30 and fill in the `webhook-token` field with the copied token:
+6. Locate line 28 and fill in the `webhook-token` field with the copied token:
    ```yaml
    webhook-token: "your_webhook_token_here"
    ```
@@ -133,7 +133,7 @@ Follow the steps below to resolve each of them:
    </div>
 
 4. Open `plugins/plsDonate/config.yml`.
-5. Locate line 27 and fill in the `api-key` field with the copied key:
+5. Locate line 25 and fill in the `api-key` field with the copied key:
    ```yaml
    api-key: "your_api_key_here"
    ```
