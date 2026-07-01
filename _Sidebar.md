@@ -8,6 +8,7 @@
   * [Commands & Permissions](Commands-&-Permissions)
   * [PlaceholderAPI Integration](PlaceholderAPI-Integration)
   * [Email Configuration](Email-Configuration)
+  * [Discord Notifications](Discord-Notifications)
   * [Donation Triggers](Donation-Triggers)
 
 <br>

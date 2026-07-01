@@ -163,16 +163,14 @@ _If you want to test email sending locally, configure your SMTP settings. Otherw
 
    ```yaml
    hosts:
-     "1":
-       host: smtp.gmail.com
+     - host: "smtp.gmail.com"
        port: 587
-       user: email@gmail.com
-       pass: your_app_password
+       user: "email@gmail.com"
+       pass: "your_app_password"
        secure: false
-
-   from:
-     name: plsDonate
-     email: ""
+       from:
+         name: "plsDonate"
+         email: ""
    ```
 
 5. Replace `your_app_password` in the `pass` field with your copied App Password.
