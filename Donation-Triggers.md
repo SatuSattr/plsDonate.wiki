@@ -6,12 +6,42 @@ The **Donation Triggers** system in **plsDonate** allows you to automate rewards
 
 Each trigger is defined inside your `triggers.yml` file under a unique key. A trigger consists of the following attributes:
 
-| Property | Type | Required | Description |
-| :--- | :--- | :--- | :--- |
-| `enabled` | Boolean | Yes | Activates or deactivates the trigger. |
-| `conditions` | List | No | A list of expression checks. The trigger will only run if **all** conditions evaluate to true. If omitted or empty, the trigger runs on every donation. |
-| `commands` | List | Yes | A list of console commands to execute when conditions are met. |
-| `require_online` | Boolean | No | If `true`, rewards are held in queue if the player is offline, then executed immediately upon their next login. If `false`, commands are executed instantly regardless of player online status. |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Property</th>
+      <th align="left">Type</th>
+      <th align="left">Required</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>enabled</code></td>
+      <td>Boolean</td>
+      <td>Yes</td>
+      <td>Activates or deactivates the trigger.</td>
+    </tr>
+    <tr>
+      <td><code>conditions</code></td>
+      <td>List</td>
+      <td>No</td>
+      <td>A list of expression checks. The trigger will only run if <strong>all</strong> conditions evaluate to true. If omitted or empty, the trigger runs on every donation.</td>
+    </tr>
+    <tr>
+      <td><code>commands</code></td>
+      <td>List</td>
+      <td>Yes</td>
+      <td>A list of console commands to execute when conditions are met.</td>
+    </tr>
+    <tr>
+      <td><code>require_online</code></td>
+      <td>Boolean</td>
+      <td>No</td>
+      <td>If <code>true</code>, rewards are held in queue if the player is offline, then executed immediately upon their next login. If <code>false</code>, commands are executed instantly regardless of player online status.</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
@@ -36,18 +66,78 @@ The system evaluates the operands as numbers first. If they cannot be parsed as 
 
 ### Supported Operators
 
-| Operator | Type | Description | Example |
-| :--- | :--- | :--- | :--- |
-| `==` | Math / String | Evaluates equality (case-insensitive for strings). | `"{method} == 'QRIS'"` |
-| `!=` | Math / String | Evaluates inequality (case-insensitive for strings). | `"{amount} != 10000"` |
-| `>` | Math | Evaluates if left is strictly greater than right. | `"{amount} > 50000"` |
-| `>=` | Math | Evaluates if left is greater than or equal to right. | `"{amount} >= 100000"` |
-| `<` | Math | Evaluates if left is strictly less than right. | `"{amount} < 5000"` |
-| `<=` | Math | Evaluates if left is less than or equal to right. | `"{amount} <= 20000"` |
-| `contains` | String | Evaluates if the left string contains the right string. | `"{message} contains 'unban'"` |
-| `!contains` | String | Evaluates if the left string does not contain the right. | `"{message} !contains 'vip'"` |
-| `has_permission` | Permission | Checks if the online player has a permission node. | `"{player} has_permission 'group.vip'"` |
-| `!has_permission` | Permission | Checks if the player does not have a permission node. | `"{player} !has_permission 'group.mvp'"` |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Operator</th>
+      <th align="left">Type</th>
+      <th align="left">Description</th>
+      <th align="left">Example</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>==</code></td>
+      <td>Math / String</td>
+      <td>Evaluates equality (case-insensitive for strings).</td>
+      <td><code>"{method} == 'QRIS'"</code></td>
+    </tr>
+    <tr>
+      <td><code>!=</code></td>
+      <td>Math / String</td>
+      <td>Evaluates inequality (case-insensitive for strings).</td>
+      <td><code>"{amount} != 10000"</code></td>
+    </tr>
+    <tr>
+      <td><code>&gt;</code></td>
+      <td>Math</td>
+      <td>Evaluates if left is strictly greater than right.</td>
+      <td><code>"{amount} &gt; 50000"</code></td>
+    </tr>
+    <tr>
+      <td><code>&gt;=</code></td>
+      <td>Math</td>
+      <td>Evaluates if left is greater than or equal to right.</td>
+      <td><code>"{amount} &gt;= 100000"</code></td>
+    </tr>
+    <tr>
+      <td><code>&lt;</code></td>
+      <td>Math</td>
+      <td>Evaluates if left is strictly less than right.</td>
+      <td><code>"{amount} &lt; 5000"</code></td>
+    </tr>
+    <tr>
+      <td><code>&lt;=</code></td>
+      <td>Math</td>
+      <td>Evaluates if left is less than or equal to right.</td>
+      <td><code>"{amount} &lt;= 20000"</code></td>
+    </tr>
+    <tr>
+      <td><code>contains</code></td>
+      <td>String</td>
+      <td>Evaluates if the left string contains the right string.</td>
+      <td><code>"{message} contains 'unban'"</code></td>
+    </tr>
+    <tr>
+      <td><code>!contains</code></td>
+      <td>String</td>
+      <td>Evaluates if the left string does not contain the right.</td>
+      <td><code>"{message} !contains 'vip'"</code></td>
+    </tr>
+    <tr>
+      <td><code>has_permission</code></td>
+      <td>Permission</td>
+      <td>Checks if the online player has a permission node.</td>
+      <td><code>"{player} has_permission 'group.vip'"</code></td>
+    </tr>
+    <tr>
+      <td><code>!has_permission</code></td>
+      <td>Permission</td>
+      <td>Checks if the player does not have a permission node.</td>
+      <td><code>"{player} !has_permission 'group.mvp'"</code></td>
+    </tr>
+  </tbody>
+</table>
 
 > [!IMPORTANT]
 > If a player is offline and a trigger uses `has_permission`, it will evaluate to `false`. Conversely, `!has_permission` will evaluate to `true` if the player is offline.
