@@ -143,6 +143,11 @@ These placeholders can be used in any text or URL field inside the `embed` block
       <td>Same as above at a custom size (8–512 px)</td>
       <td><code>https://visage.surgeplay.com/face/128/&lt;TextureId&gt;</code></td>
     </tr>
+    <tr>
+      <td><code>{SKIN_TEXTURE_ID_SKIN_RESTORER}</code></td>
+      <td>Raw Mojang texture hash from SkinsRestorer (e.g. <code>a3b4c5d6...</code>). Safe in URL fields — hex only, no encoding needed. Returns empty string if SkinsRestorer is not installed or the player is offline.</td>
+      <td><code>a3b4c5d6e7f8...</code></td>
+    </tr>
   </tbody>
 </table>
 
