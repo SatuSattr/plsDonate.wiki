@@ -38,8 +38,8 @@ This page lists all the commands and permission nodes available in **plsDonate**
     </tr>
     <tr>
       <td align="center">5</td>
-      <td><code>/pdn leaderboard [page]</code></td>
-      <td>Show the top donators (alias: <code>/pdn top</code>) <em>(admin)</em></td>
+      <td><code>/pdn top [page]</code></td>
+      <td>Show the top donators <em>(admin)</em></td>
       <td><code>plsdonate.donate.top</code></td>
     </tr>
     <tr>
@@ -107,7 +107,7 @@ Displays the help menu listing available commands and syntax for players.
 
 ### 3. `/donate top [page]`
 Displays the paginated leaderboard of top donators on the server.
-* **Usage:** `/donate top [page]` or `/donate leaderboard [page]`
+* **Usage:** `/donate top [page]`
 * **Permission:** `plsdonate.donate.top` *(Default: true)*
 
 ### 4. `/donate milestone`
